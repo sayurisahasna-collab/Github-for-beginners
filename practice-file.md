@@ -1,3 +1,15 @@
+Name: Sayuri Athukorala
+Course: Github for beginners
+Learning GitHub basics
+
+
+
+
+
+
+
+
+
 # 📝 Practice File for Git Exercises
 
 This file is designed for you to practice making changes, commits, and pull requests. Feel free to modify any section!
